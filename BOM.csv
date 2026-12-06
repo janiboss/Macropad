@@ -1,0 +1,6 @@
+Part,Type,Quantity,Unit price (EUR),Line total (EUR),Link,Vendor,Funding,Notes
+PCB,PCB,1,14.80,14.80,https://portal.multi-circuit-boards.eu,multi-circuit-boards,Grant,
+ESP32-S2 Mini,Part,1,5.99,5.99,https://www.amazon.de/gp/product/B0BGPD6CV5/ref=ox_sc_act_title_1?smid=A3SCFTIO8CSK1X&psc=1,Amazon,Grant,
+Switches,Part,1,5.99,5.99,https://www.amazon.de/gp/product/B0F223JY4P/ref=ewc_pr_img_2?smid=A337DVSTGBI16J&psc=1,Amazon,Grant,
+Shell,3D printed,1,,,,,Already own,
+Total,,,,26.78,,,,
